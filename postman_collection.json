@@ -1,0 +1,39 @@
+{
+  "info": {
+    "name": "eSports Challenge League API",
+    "_postman_id": "1234-5678-90ab-cdef",
+    "description": "Colección para testear endpoints de Sales Aggregation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Sales Aggregates",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{BASE_URL}}/sales/aggregates?from={{FROM_DATE}}&to={{TO_DATE}}&branch={{BRANCH}}",
+          "host": ["{{BASE_URL}}"],
+          "path": ["sales", "aggregates"],
+          "query": [
+            {"key": "from", "value": "{{FROM_DATE}}"},
+            {"key": "to", "value": "{{TO_DATE}}"},
+            {"key": "branch", "value": "{{BRANCH}}"}
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {"key": "BASE_URL", "value": "http://localhost:8080"},
+    {"key": "FROM_DATE", "value": "2025-10-26T00:00:00Z"},
+    {"key": "TO_DATE", "value": "2025-11-02T23:59:59Z"},
+    {"key": "BRANCH", "value": ""}
+  ]
+}
